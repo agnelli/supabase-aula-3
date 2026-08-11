@@ -1,0 +1,12 @@
+# Arquivos de variáveis de ambiente (Segurança)
+.env
+.env.*
+
+# Ambiente virtual Python / uv
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Configurações do sistema operacional
+.DS_Store
